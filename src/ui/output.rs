@@ -22,7 +22,7 @@ pub fn title(text: &str) {
 }
 
 pub fn banner() {
-    title("🚀 Shipit");
+    title("Shipit");
 }
 
 pub fn heading(text: &str) {
