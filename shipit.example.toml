@@ -1,0 +1,7 @@
+default_branch = "main"
+default_remote = "origin"
+protected_branches = ["main", "master", "develop", "release/*"]
+sync_strategy = "ff-only"
+interactive = true
+secret_patterns = ["*.secret", "config/private/*"]
+secret_allow = []
